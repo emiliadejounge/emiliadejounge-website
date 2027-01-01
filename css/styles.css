@@ -104,16 +104,7 @@ img, .role-media, .interest-photo, .hero-photo {
   border-bottom: 1px solid var(--line);
 }
 
-.brand {
-  font-family: 'Caveat', cursive;
-  font-weight: 700;
-  font-size: 32px;
-  letter-spacing: 0.02em;
-  color: var(--cream);
-  text-decoration: none;
-  transition: color .3s ease;
-}
-.site-header.scrolled .brand { color: var(--ink); }
+.brand img { display: block; }
 
 .primary-nav {
   display: flex;
